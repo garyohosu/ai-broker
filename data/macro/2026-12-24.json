@@ -2,17 +2,17 @@
   "date": "2026-12-24",
   "indices": {
     "N225": {
-      "close": 61438.76,
-      "prev_close": 60482.35,
-      "change": 956.41,
-      "change_pct": 1.58
+      "close": 60615.39,
+      "prev_close": 60196.63,
+      "change": 418.76,
+      "change_pct": 0.7
     },
     "TOPIX": {
-      "close": 412.3,
-      "prev_close": 404.3,
-      "change": 8.0,
-      "change_pct": 1.98
+      "close": 412.9,
+      "prev_close": 409.5,
+      "change": 3.4,
+      "change_pct": 0.83
     }
   },
-  "fetched_at": "2026-12-23T15:02:49.928506"
+  "fetched_at": "2026-12-24T16:30:10.839842"
 }
