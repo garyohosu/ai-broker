@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-28",
+  "agents": {
+    "taro": {
+      "name": "上昇太郎",
+      "total": 1137916.0,
+      "prev": 1149344.0,
+      "change": -11428.0,
+      "change_pct": -0.99,
+      "holdings": [
+        {
+          "ticker": "9983.T",
+          "shares": 3,
+          "price": 76250.0,
+          "value": 228750.0
+        },
+        {
+          "ticker": "6501.T",
+          "shares": 48,
+          "price": 5889.0,
+          "value": 282672.0
+        },
+        {
+          "ticker": "4502.T",
+          "shares": 41,
+          "price": 6974.0,
+          "value": 285934.0
+        },
+        {
+          "ticker": "6861.T",
+          "shares": 22,
+          "price": 15480.0,
+          "value": 340560.0
+        }
+      ],
+      "cash": 0.0
+    },
+    "aiko": {
+      "name": "速読アイ子",
+      "total": 1109528.0,
+      "prev": 1109339.0,
+      "change": 189.0,
+      "change_pct": 0.02,
+      "holdings": [
+        {
+          "ticker": "3382.T",
+          "shares": 122,
+          "price": 2270.0,
+          "value": 276940.0
+        },
+        {
+          "ticker": "4519.T",
+          "shares": 38,
+          "price": 7274.0,
+          "value": 276412.0
+        },
+        {
+          "ticker": "1306.T",
+          "shares": 674,
+          "price": 411.3,
+          "value": 277216.0
+        },
+        {
+          "ticker": "4502.T",
+          "shares": 40,
+          "price": 6974.0,
+          "value": 278960.0
+        }
+      ],
+      "cash": 0.0
+    },
+    "ribao": {
+      "name": "反町リバ男",
+      "total": 871711.0,
+      "prev": 875997.0,
+      "change": -4286.0,
+      "change_pct": -0.49,
+      "holdings": [
+        {
+          "ticker": "6501.T",
+          "shares": 37,
+          "price": 5889.0,
+          "value": 217893.0
+        },
+        {
+          "ticker": "9432.T",
+          "shares": 1199,
+          "price": 182.3,
+          "value": 218578.0
+        },
+        {
+          "ticker": "7267.T",
+          "shares": 116,
+          "price": 1875.5,
+          "value": 217558.0
+        },
+        {
+          "ticker": "7203.T",
+          "shares": 62,
+          "price": 3511.0,
+          "value": 217682.0
+        }
+      ],
+      "cash": 0.0
+    },
+    "jiro": {
+      "name": "金利次郎",
+      "total": 752315.0,
+      "prev": 753869.0,
+      "change": -1554.0,
+      "change_pct": -0.21,
+      "holdings": [
+        {
+          "ticker": "6758.T",
+          "shares": 44,
+          "price": 4249.0,
+          "value": 186956.0
+        },
+        {
+          "ticker": "9433.T",
+          "shares": 65,
+          "price": 2898.5,
+          "value": 188402.0
+        },
+        {
+          "ticker": "6902.T",
+          "shares": 91,
+          "price": 2060.0,
+          "value": 187460.0
+        },
+        {
+          "ticker": "1321.T",
+          "shares": 303,
+          "price": 625.4,
+          "value": 189496.0
+        }
+      ],
+      "cash": 0.0
+    },
+    "omakaseko": {
+      "name": "運任せ子",
+      "total": 823186.0,
+      "prev": 824214.0,
+      "change": -1028.0,
+      "change_pct": -0.12,
+      "holdings": [
+        {
+          "ticker": "6861.T",
+          "shares": 13,
+          "price": 15480.0,
+          "value": 201240.0
+        },
+        {
+          "ticker": "7751.T",
+          "shares": 40,
+          "price": 5045.0,
+          "value": 201800.0
+        },
+        {
+          "ticker": "6758.T",
+          "shares": 48,
+          "price": 4249.0,
+          "value": 203952.0
+        },
+        {
+          "ticker": "4502.T",
+          "shares": 31,
+          "price": 6974.0,
+          "value": 216194.0
+        }
+      ],
+      "cash": 0.0
+    },
+    "mirai": {
+      "name": "進化未来",
+      "total": 908953.0,
+      "prev": 911862.0,
+      "change": -2909.0,
+      "change_pct": -0.32,
+      "holdings": [
+        {
+          "ticker": "6501.T",
+          "shares": 17,
+          "price": 5889.0,
+          "value": 100113.0
+        },
+        {
+          "ticker": "4502.T",
+          "shares": 18,
+          "price": 6974.0,
+          "value": 125532.0
+        },
+        {
+          "ticker": "6861.T",
+          "shares": 4,
+          "price": 15480.0,
+          "value": 61920.0
+        },
+        {
+          "ticker": "3382.T",
+          "shares": 22,
+          "price": 2270.0,
+          "value": 49940.0
+        },
+        {
+          "ticker": "4519.T",
+          "shares": 6,
+          "price": 7274.0,
+          "value": 43644.0
+        },
+        {
+          "ticker": "1306.T",
+          "shares": 123,
+          "price": 411.3,
+          "value": 50590.0
+        },
+        {
+          "ticker": "9432.T",
+          "shares": 277,
+          "price": 182.3,
+          "value": 50497.0
+        },
+        {
+          "ticker": "7267.T",
+          "shares": 27,
+          "price": 1875.5,
+          "value": 50638.0
+        },
+        {
+          "ticker": "7203.T",
+          "shares": 14,
+          "price": 3511.0,
+          "value": 49154.0
+        },
+        {
+          "ticker": "6758.T",
+          "shares": 17,
+          "price": 4249.0,
+          "value": 72233.0
+        },
+        {
+          "ticker": "9433.T",
+          "shares": 17,
+          "price": 2898.5,
+          "value": 49274.0
+        },
+        {
+          "ticker": "6902.T",
+          "shares": 24,
+          "price": 2060.0,
+          "value": 49440.0
+        },
+        {
+          "ticker": "1321.T",
+          "shares": 80,
+          "price": 625.4,
+          "value": 50032.0
+        },
+        {
+          "ticker": "7751.T",
+          "shares": 21,
+          "price": 5045.0,
+          "value": 105945.0
+        }
+      ],
+      "cash": 0.0
+    }
+  }
+}
