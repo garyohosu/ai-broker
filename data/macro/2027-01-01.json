@@ -1,0 +1,18 @@
+{
+  "date": "2027-01-01",
+  "indices": {
+    "N225": {
+      "close": 61060.46,
+      "prev_close": 60755.81,
+      "change": 304.65,
+      "change_pct": 0.5
+    },
+    "TOPIX": {
+      "close": 419.3,
+      "prev_close": 417.5,
+      "change": 1.8,
+      "change_pct": 0.43
+    }
+  },
+  "fetched_at": "2026-12-31T15:36:16.007745"
+}
